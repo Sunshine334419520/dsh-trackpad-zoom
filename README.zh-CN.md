@@ -72,7 +72,7 @@ dsh plugin --profile desktop add "$PWD"
 
 ## 兼容与限制
 
-- **DeepSeek Harness：** 桌面版，渲染内核为 Chromium 128+（第一个实现标准 CSS `zoom` 的版本）。已在当前桌面版 Chromium 152 上验证。
+- **DeepSeek Harness：** 需要 `^0.3.0-rc.5`（已在 0.3.0-rc.5 验证）；桌面版渲染内核为 Chromium 128+（第一个实现标准 CSS `zoom` 的版本，当前版本为 Chromium 152）。
 - **macOS：** 触摸板捏合原生映射为 `Ctrl` + 滚轮，无需配置。
 - **Windows / Linux：** 同样走 `Ctrl` + 滚轮路径，按住 `Ctrl` 滚鼠标滚轮也生效。
 - **浏览器里的 Web 版：** 手势可用，但浏览器级的缩放快捷键仍归浏览器所有。

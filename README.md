@@ -72,7 +72,7 @@ Both live in the renderer's `localStorage` and are written 200 ms after a gestur
 
 ## Compatibility & limits
 
-- **DeepSeek Harness:** desktop build, any version whose renderer is Chromium 128+ (the first release with standardized CSS `zoom`). Verified on the current desktop build, Chromium 152.
+- **DeepSeek Harness:** `^0.3.0-rc.5` (verified on 0.3.0-rc.5); the desktop build is supported when its renderer is Chromium 128+ (the first release with standardized CSS `zoom`; current build Chromium 152).
 - **macOS:** trackpad pinch maps to `Ctrl` + wheel in Chromium natively; nothing to configure.
 - **Windows / Linux:** the same `Ctrl` + wheel path applies; a mouse wheel with `Ctrl` held works too.
 - **Browser-embedded web UI:** the gesture works, but browser-level zoom shortcuts stay owned by the browser.
